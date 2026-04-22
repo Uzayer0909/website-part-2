@@ -1,0 +1,199 @@
+/* Reset default margins and set font */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar styles */
+.navbar {
+  background-color: #333;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: block;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  background-color: #555;
+}
+
+/* Mobile Menu Button */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Slider Styles */
+.slider {
+  width: 100%;
+  max-height: 400px;
+  overflow: hidden;
+  position: relative;
+}
+
+.slide {
+  width: 100%;
+  display: none;
+}
+
+.slide.active {
+  display: block;
+}
+img {
+  width: 100%;
+  height: auto;
+}
+
+
+footer {
+  background-color: #333;
+  color:white;
+  text-align:center;
+  padding: 12px 10px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width:100%;
+  z-index:100;
+  font-size: 15px;
+}
+
+footer .social-links a {
+  color: #ddd;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+footer .social-links a:hover {
+  color: #fff;
+  text-decoration:underline;
+}
+
+
+
+
+.content {
+  padding: 20px;
+  text-align: center;
+
+}
+
+
+
+
+
+
+
+
+/* ✅ Responsive Design */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: #333;
+    width: 100%;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links li a {
+    text-align: center;
+    border-top: 1px solid #444;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+}
+
+/* Make images resize nicely */
+
+
+
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 10px;
+  margin-top: 20px;
+
+
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+
+
+
+.contact-form {
+  max-width: 440px;
+  margin: 0 auto;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+
+
+
+
+.contact-form button input,
+.contact-form textarea {
+  padding:8px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+
+}
+
+
+.contact form button {
+  background-color:#333;
+  color:white;
+  padding:10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+.contact-form button:hover {
+  background-color:#555;
+
+}
+
